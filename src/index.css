@@ -3,9 +3,9 @@
 /* Brittany Chiang–inspired theme: dark navy + teal accent */
 @theme {
 	/* Backgrounds */
-	--color-primary-bg: #0a192f;
-	--color-secondary-bg: #112240;
-	--color-tertiary-bg: #0d2137;
+	--color-primary-bg: #07101e;
+	--color-secondary-bg: #0d1929;
+	--color-tertiary-bg: #0a1525;
 	/* Text */
 	--color-text: #ccd6f6;
 	--color-text-muted: #8892b0;
@@ -14,7 +14,7 @@
 	--color-accent: #64ffda;
 	--color-accent-dim: rgba(100, 255, 218, 0.15);
 	/* Borders */
-	--color-border: #233554;
+	--color-border: #1e3048;
 	--color-border-subtle: rgba(204, 214, 246, 0.08);
 }
 

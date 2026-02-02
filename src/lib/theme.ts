@@ -4,12 +4,12 @@
  * Use these values when you need raw hex (e.g. meta theme-color, canvas).
  */
 export const THEME = {
-	primaryBg: "#0a192f",
-	secondaryBg: "#112240",
-	tertiaryBg: "#0d2137",
+	primaryBg: "#07101e",
+	secondaryBg: "#0d1929",
+	tertiaryBg: "#0a1525",
 	text: "#ccd6f6",
 	textMuted: "#8892b0",
 	textSubtle: "#5a6785",
 	accent: "#64ffda",
-	border: "#233554",
+	border: "#1e3048",
 } as const;
