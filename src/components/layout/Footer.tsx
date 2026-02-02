@@ -5,7 +5,7 @@ import { LINKS } from "@/lib";
 const Footer: Component = () => {
 	const year = new Date().getFullYear();
 	return (
-		<footer class="border-t border-zinc-200 py-8 text-center text-sm text-zinc-500">
+		<footer class="border-t border-border-subtle py-8 text-center text-sm text-text-muted">
 			<Container>
 				<p>© {year} Portfolio. Built with Solid + Vite.</p>
 				<div class="mt-2 flex justify-center gap-4">
@@ -13,7 +13,7 @@ const Footer: Component = () => {
 						href={LINKS.github}
 						target="_blank"
 						rel="noopener noreferrer"
-						class="hover:text-green-700"
+						class="hover:text-accent transition-colors"
 					>
 						GitHub
 					</a>
@@ -21,7 +21,7 @@ const Footer: Component = () => {
 						href={LINKS.linkedin}
 						target="_blank"
 						rel="noopener noreferrer"
-						class="hover:text-green-700"
+						class="hover:text-accent transition-colors"
 					>
 						LinkedIn
 					</a>
