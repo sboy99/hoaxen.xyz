@@ -27,15 +27,26 @@
 	/* Content padding (Brittany-style): generous horizontal spacing from viewport edge */
 	--safe-area-content-x: clamp(1.5rem, 10vw, 6rem);
 	--safe-area-content-y: clamp(1.5rem, 10vh, 6rem);
-	/* Right sidebar width so main content doesn’t overlap */
+	/* Right sidebar width so main content doesn't overlap */
 	--sidebar-width: 8rem;
 	/* Left static panel width (Brittany Chiang–style layout) */
 	--left-panel-width: clamp(280px, 42vw, 480px);
 }
 
+@media (max-width: 1023px) {
+	:root {
+		--safe-area-content-x: 1rem;
+	}
+}
+
 /* Base: apply theme to document */
 html {
 	scroll-behavior: smooth;
+}
+
+::selection {
+	background-color: var(--color-secondary-bg);
+	color: var(--color-text);
 }
 
 body {

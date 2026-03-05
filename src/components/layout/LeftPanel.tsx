@@ -25,17 +25,24 @@ const LeftPanel: Component = () => {
 			class={cn(
 				"flex h-full flex-col justify-between px-[var(--safe-area-content-x)] py-[var(--safe-area-content-y)]",
 				"fixed left-0 top-0 z-10 h-screen w-[var(--left-panel-width)] border-r border-dashed border-border-subtle",
-				"max-lg:relative max-lg:z-0 max-lg:h-auto max-lg:min-h-[50vh] max-lg:w-full max-lg:border-r-0 max-lg:border-b max-lg:border-dashed max-lg:border-border-subtle",
+				"max-lg:relative max-lg:z-0 max-lg:h-auto max-lg:min-h-0 max-lg:w-full max-lg:border-r-0 max-lg:border-b max-lg:border-dashed max-lg:border-border-subtle max-lg:py-6",
 			)}
 			aria-label="Intro and navigation"
 		>
 			<div class="flex flex-col">
-				<h1 class="mt-6 text-3xl font-bold text-text md:text-4xl lg:text-5xl">
+				<h1 class="mt-6 max-lg:mt-0 text-3xl font-bold text-text md:text-4xl lg:text-5xl">
 					{SITE.name}
 				</h1>
-				<h2 class="mt-2 text-xl text-text-muted md:text-2xl">{SITE.tagline}</h2>
-				<p class="mt-4 max-w-md text-text-muted">{SITE.description}</p>
-				<nav class="mt-10 flex flex-col gap-4" aria-label="Main">
+				<h2 class="mt-2 max-lg:mt-1 text-xl text-text-muted md:text-2xl">
+					{SITE.tagline}
+				</h2>
+				<p class="mt-4 max-lg:mt-2 max-w-md text-text-muted">
+					{SITE.description}
+				</p>
+				<nav
+					class="mt-10 max-lg:mt-6 flex flex-col gap-4 max-lg:gap-2"
+					aria-label="Main"
+				>
 					{navLinks.map((link) => (
 						<a
 							href={link.href}
@@ -47,7 +54,7 @@ const LeftPanel: Component = () => {
 				</nav>
 			</div>
 			<nav
-				class="mt-10 flex flex-wrap gap-4 max-lg:mb-8"
+				class="mt-10 max-lg:mt-6 flex flex-wrap gap-4 max-lg:gap-3 max-lg:mb-4"
 				aria-label="Social links"
 			>
 				{socialLinks.map((link) => {

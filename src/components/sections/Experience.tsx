@@ -40,11 +40,11 @@ const Experience: Component = () => {
 	return (
 		<div class="space-y-12">
 			{jobs.map((job, i) => (
-				<div key={i} class="relative flex gap-6">
-					<div class="flex flex-col items-end text-right text-sm text-text-subtle min-w-[7rem]">
+				<div key={i} class="relative flex flex-col md:flex-row gap-2 md:gap-6">
+					<div class="flex flex-col md:items-end md:text-right text-sm text-text-subtle md:min-w-[7rem] shrink-0">
 						<span>{job.range}</span>
 					</div>
-					<div class="flex-1 min-w-0 border-l border-border-subtle pl-6 -ml-px">
+					<div class="flex-1 min-w-0 border-t md:border-t-0 md:border-l border-border-subtle pt-4 md:pt-0 md:pl-6 md:-ml-px">
 						<h3 class="text-text font-semibold">
 							{job.title} · {job.company}
 						</h3>
