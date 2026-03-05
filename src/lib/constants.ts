@@ -12,5 +12,6 @@ export const SITE = {
 export const LINKS = {
 	github: "https://github.com",
 	linkedin: "https://linkedin.com",
+	twitter: "https://twitter.com",
 	email: "mailto:hello@example.com",
 } as const;

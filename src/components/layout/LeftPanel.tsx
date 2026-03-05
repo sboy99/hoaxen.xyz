@@ -1,4 +1,5 @@
 import type { Component } from "solid-js";
+import { GitHubIcon, LinkedInIcon, TwitterIcon } from "@/components/icons";
 import { cn, LINKS, SITE } from "@/lib";
 
 const navLinks = [
@@ -8,9 +9,14 @@ const navLinks = [
 	{ href: "#writing", label: "Writing" },
 ];
 
-const socialLinks = [
-	{ href: LINKS.github, label: "GitHub" },
-	{ href: LINKS.linkedin, label: "LinkedIn" },
+const socialLinks: {
+	href: string;
+	label: string;
+	icon: Component<{ class?: string }>;
+}[] = [
+	{ href: LINKS.github, label: "GitHub", icon: GitHubIcon },
+	{ href: LINKS.linkedin, label: "LinkedIn", icon: LinkedInIcon },
+	{ href: LINKS.twitter, label: "Twitter", icon: TwitterIcon },
 ];
 
 const LeftPanel: Component = () => {
@@ -18,8 +24,8 @@ const LeftPanel: Component = () => {
 		<aside
 			class={cn(
 				"flex h-full flex-col justify-between px-[var(--safe-area-content-x)] py-[var(--safe-area-content-y)]",
-				"fixed left-0 top-0 z-10 h-screen w-[var(--left-panel-width)]",
-				"max-lg:relative max-lg:z-0 max-lg:h-auto max-lg:min-h-[50vh] max-lg:w-full",
+				"fixed left-0 top-0 z-10 h-screen w-[var(--left-panel-width)] border-r border-dashed border-border-subtle",
+				"max-lg:relative max-lg:z-0 max-lg:h-auto max-lg:min-h-[50vh] max-lg:w-full max-lg:border-r-0 max-lg:border-b max-lg:border-dashed max-lg:border-border-subtle",
 			)}
 			aria-label="Intro and navigation"
 		>
@@ -40,18 +46,25 @@ const LeftPanel: Component = () => {
 					))}
 				</nav>
 			</div>
-			<div class="mt-10 flex flex-col gap-4 max-lg:mb-8">
-				{socialLinks.map((link) => (
-					<a
-						href={link.href}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="text-text-muted hover:text-accent transition-colors w-fit"
-					>
-						{link.label}
-					</a>
-				))}
-			</div>
+			<nav
+				class="mt-10 flex flex-wrap gap-4 max-lg:mb-8"
+				aria-label="Social links"
+			>
+				{socialLinks.map((link) => {
+					const Icon = link.icon;
+					return (
+						<a
+							href={link.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="text-text-muted hover:text-accent transition-colors rounded p-1 -m-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary-bg"
+							aria-label={link.label}
+						>
+							<Icon class="size-5" />
+						</a>
+					);
+				})}
+			</nav>
 		</aside>
 	);
 };

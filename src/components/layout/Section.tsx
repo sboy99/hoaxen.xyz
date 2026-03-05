@@ -11,7 +11,14 @@ type SectionProps = JSX.HTMLAttributes<HTMLElement> & {
 const Section: Component<SectionProps> = (props) => {
 	const { id, title, class: className, children, ...rest } = props;
 	return (
-		<section id={id} class={cn("py-16 md:py-24", className)} {...rest}>
+		<section
+			id={id}
+			class={cn(
+				"-mx-[var(--safe-area-content-x)] border-b border-dashed border-border-subtle px-[var(--safe-area-content-x)] py-16 md:py-24",
+				className,
+			)}
+			{...rest}
+		>
 			<Container>
 				{title && (
 					<h2 class="mb-10 text-2xl font-bold text-text md:text-3xl">
