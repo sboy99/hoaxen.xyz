@@ -15,6 +15,7 @@ const LeftPanel: Component = () => {
 		<aside
 			class={cn(
 				"flex h-full flex-col justify-between px-[var(--safe-area-content-x)] py-[var(--safe-area-content-y)]",
+				"lg:px-[var(--left-panel-padding-x)] lg:py-[var(--left-panel-padding-y)]",
 				"fixed left-0 top-0 z-10 h-screen w-[var(--left-panel-width)] border-r border-dashed border-border-subtle",
 				"max-lg:relative max-lg:z-0 max-lg:h-auto max-lg:min-h-0 max-lg:w-full max-lg:border-r-0 max-lg:border-b max-lg:border-dashed max-lg:border-border-subtle max-lg:py-6",
 			)}

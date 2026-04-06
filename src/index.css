@@ -25,12 +25,14 @@
 	--safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
 	--safe-area-inset-left: env(safe-area-inset-left, 0px);
 	/* Content padding (Brittany-style): generous horizontal spacing from viewport edge */
-	--safe-area-content-x: clamp(1.5rem, 10vw, 6rem);
+	--safe-area-content-x: clamp(1.5rem, 8vw, 4.5rem);
 	--safe-area-content-y: clamp(1.5rem, 10vh, 6rem);
 	/* Right sidebar width so main content doesn't overlap */
 	--sidebar-width: 8rem;
-	/* Left static panel width (Brittany Chiang–style layout) */
-	--left-panel-width: clamp(280px, 42vw, 480px);
+	/* Left static panel: width + inner padding (tighter than main column) */
+	--left-panel-width: clamp(260px, 36vw, 420px);
+	--left-panel-padding-x: clamp(1rem, 3.5vw, 2rem);
+	--left-panel-padding-y: clamp(1rem, 6vh, 3.25rem);
 }
 
 @media (max-width: 1023px) {

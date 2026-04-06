@@ -1,8 +1,8 @@
 {
 	"site": {
-		"name": "Portfolio",
-		"tagline": "Developer & creator",
-		"description": "Personal portfolio and projects"
+		"name": "Sagar",
+		"tagline": "Backend Developer",
+		"description": "I build the stuff users never see but always depend on: APIs, databases, and the glue that keeps services talking. I like systems that are boring in production and honest in the logs."
 	},
 	"links": {
 		"github": "https://github.com",
@@ -24,9 +24,9 @@
 	],
 	"about": {
 		"paragraphs": [
-			"I'm a frontend engineer focused on building pixel-perfect, intuitive user interfaces. I enjoy working at the intersection of design and engineering, where great user experience meets robust, clean, and scalable code.",
-			"Currently, I work on the component library team to help maintain and evolve our design system. In this role, I lead accessibility efforts across components, tooling, and patterns, partnering closely with designers and engineers to ensure accessibility is part of our core architecture.",
-			"Previously, I've worked across a wide range of environments, from product studios to startups and large tech companies. Outside of work, you can usually find me building side projects or exploring the outdoors."
+			"I build the stuff users never see but always depend on: APIs, databases, and the glue that keeps services talking. I like systems that are boring in production and honest in the logs.",
+			"These days I spend most of my time in cloud and infra land—pipelines, containers, and making deploys feel routine instead of scary. If it can be automated, measured, or made safer, I'm interested.",
+			"I've shipped in scrappy startups and bigger teams, and I still get a kick out of a clean architecture diagram and a dashboard that actually tells the truth. Off the clock, I'm usually breaking something on purpose in a homelab or chasing good coffee."
 		]
 	},
 	"experience": {
