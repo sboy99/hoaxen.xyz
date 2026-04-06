@@ -1,0 +1,115 @@
+{
+	"site": {
+		"name": "Portfolio",
+		"tagline": "Developer & creator",
+		"description": "Personal portfolio and projects"
+	},
+	"links": {
+		"github": "https://github.com",
+		"linkedin": "https://linkedin.com",
+		"twitter": "https://twitter.com",
+		"email": "mailto:hello@example.com"
+	},
+	"navigation": [
+		{ "id": "about", "label": "About" },
+		{ "id": "experience", "label": "Experience" },
+		{ "id": "projects", "label": "Projects" },
+		{ "id": "writing", "label": "Writing" }
+	],
+	"sections": [
+		{ "id": "about", "title": "About", "alignTopOnDesktop": true },
+		{ "id": "experience", "title": "Experience" },
+		{ "id": "projects", "title": "Projects" },
+		{ "id": "writing", "title": "Writing" }
+	],
+	"about": {
+		"paragraphs": [
+			"I'm a frontend engineer focused on building pixel-perfect, intuitive user interfaces. I enjoy working at the intersection of design and engineering, where great user experience meets robust, clean, and scalable code.",
+			"Currently, I work on the component library team to help maintain and evolve our design system. In this role, I lead accessibility efforts across components, tooling, and patterns, partnering closely with designers and engineers to ensure accessibility is part of our core architecture.",
+			"Previously, I've worked across a wide range of environments, from product studios to startups and large tech companies. Outside of work, you can usually find me building side projects or exploring the outdoors."
+		]
+	},
+	"experience": {
+		"jobs": [
+			{
+				"range": "2024 — Present",
+				"title": "Senior Frontend Engineer",
+				"company": "Company",
+				"description": "Build and maintain critical components used across the product. Work closely with cross-functional teams to implement and advocate for best practices in web accessibility.",
+				"tech": ["JavaScript", "TypeScript", "React", "Storybook"]
+			},
+			{
+				"range": "2020 — 2024",
+				"title": "Lead Engineer",
+				"company": "Agency",
+				"description": "Build, style, and ship high-quality websites and digital experiences for a diverse array of projects. Provide leadership within the engineering department.",
+				"tech": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js"]
+			},
+			{
+				"range": "2018 — 2020",
+				"title": "Engineer",
+				"company": "Startup",
+				"description": "Developed and styled interactive web apps. Worked with the UI team to engineer and improve major features of customer-facing applications.",
+				"tech": ["JavaScript", "React", "CSS", "HTML"]
+			}
+		]
+	},
+	"projects": {
+		"items": [
+			{
+				"title": "Build a Spotify Connected App",
+				"description": "Video course that teaches how to build a web app with the Spotify Web API. Topics covered include REST APIs, user auth flows, Node, Express, React, and more.",
+				"href": "#",
+				"tech": ["React", "Express", "Spotify API"]
+			},
+			{
+				"title": "Portfolio Site",
+				"description": "Personal portfolio built with Solid, Vite, and Tailwind. Accessible, responsive, and fast.",
+				"href": "#",
+				"tech": ["Solid", "Vite", "Tailwind"]
+			},
+			{
+				"title": "Project Archive",
+				"description": "A collection of past work including design systems, side projects, and open source contributions.",
+				"href": "#",
+				"tech": ["Various"]
+			}
+		]
+	},
+	"writing": {
+		"articles": [
+			{
+				"year": "2024",
+				"title": "5 Common Accessibility Pitfalls and How to Avoid Them",
+				"href": "#"
+			},
+			{
+				"year": "2020",
+				"title": "Integrating Search with a Headless CMS",
+				"href": "#"
+			},
+			{
+				"year": "2019",
+				"title": "Building a Headless Mobile App CMS From Scratch",
+				"href": "#"
+			}
+		]
+	},
+	"social": [
+		{ "network": "github", "label": "GitHub" },
+		{ "network": "linkedin", "label": "LinkedIn" },
+		{ "network": "twitter", "label": "Twitter" }
+	],
+	"footer": {
+		"copyrightName": "Portfolio",
+		"credit": "Built with Solid + Vite.",
+		"links": [
+			{ "network": "github", "label": "GitHub" },
+			{ "network": "linkedin", "label": "LinkedIn" }
+		]
+	},
+	"hero": {
+		"primaryCta": "View work",
+		"secondaryCta": "Contact"
+	}
+}

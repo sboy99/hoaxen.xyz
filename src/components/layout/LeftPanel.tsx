@@ -1,23 +1,14 @@
 import type { Component } from "solid-js";
 import { GitHubIcon, LinkedInIcon, TwitterIcon } from "@/components/icons";
-import { cn, LINKS, SITE } from "@/lib";
+import { CONTENT, cn, LINKS, SITE } from "@/lib";
 
-const navLinks = [
-	{ href: "#about", label: "About" },
-	{ href: "#experience", label: "Experience" },
-	{ href: "#projects", label: "Projects" },
-	{ href: "#writing", label: "Writing" },
-];
+const socialIcons = {
+	github: GitHubIcon,
+	linkedin: LinkedInIcon,
+	twitter: TwitterIcon,
+} as const;
 
-const socialLinks: {
-	href: string;
-	label: string;
-	icon: Component<{ class?: string }>;
-}[] = [
-	{ href: LINKS.github, label: "GitHub", icon: GitHubIcon },
-	{ href: LINKS.linkedin, label: "LinkedIn", icon: LinkedInIcon },
-	{ href: LINKS.twitter, label: "Twitter", icon: TwitterIcon },
-];
+type SocialNetwork = keyof typeof socialIcons;
 
 const LeftPanel: Component = () => {
 	return (
@@ -43,9 +34,9 @@ const LeftPanel: Component = () => {
 					class="mt-10 max-lg:mt-6 flex flex-col gap-4 max-lg:gap-2"
 					aria-label="Main"
 				>
-					{navLinks.map((link) => (
+					{CONTENT.navigation.map((link) => (
 						<a
-							href={link.href}
+							href={`#${link.id}`}
 							class="text-text-muted hover:text-accent transition-colors w-fit"
 						>
 							{link.label}
@@ -57,11 +48,13 @@ const LeftPanel: Component = () => {
 				class="mt-10 max-lg:mt-6 flex flex-wrap gap-4 max-lg:gap-3 max-lg:mb-4"
 				aria-label="Social links"
 			>
-				{socialLinks.map((link) => {
-					const Icon = link.icon;
+				{CONTENT.social.map((link) => {
+					const network = link.network as SocialNetwork;
+					const Icon = socialIcons[network];
+					const href = LINKS[network];
 					return (
 						<a
-							href={link.href}
+							href={href}
 							target="_blank"
 							rel="noopener noreferrer"
 							class="text-text-muted hover:text-accent transition-colors rounded p-1 -m-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary-bg"

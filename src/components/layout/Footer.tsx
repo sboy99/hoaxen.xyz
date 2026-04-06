@@ -1,30 +1,26 @@
 import type { Component } from "solid-js";
 import { Container } from "@/components/ui";
-import { LINKS } from "@/lib";
+import { CONTENT, LINKS } from "@/lib";
 
 const Footer: Component = () => {
 	const year = new Date().getFullYear();
 	return (
 		<footer class="border-t border-border-subtle py-8 text-center text-sm text-text-muted">
 			<Container>
-				<p>© {year} Portfolio. Built with Solid + Vite.</p>
+				<p>
+					© {year} {CONTENT.footer.copyrightName}. {CONTENT.footer.credit}
+				</p>
 				<div class="mt-2 flex justify-center gap-4">
-					<a
-						href={LINKS.github}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="hover:text-accent transition-colors"
-					>
-						GitHub
-					</a>
-					<a
-						href={LINKS.linkedin}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="hover:text-accent transition-colors"
-					>
-						LinkedIn
-					</a>
+					{CONTENT.footer.links.map((link) => (
+						<a
+							href={LINKS[link.network as keyof typeof LINKS]}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="hover:text-accent transition-colors"
+						>
+							{link.label}
+						</a>
+					))}
 				</div>
 			</Container>
 		</footer>

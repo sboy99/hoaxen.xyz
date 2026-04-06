@@ -1,6 +1,6 @@
 import type { Component } from "solid-js";
 import { Button } from "@/components/ui";
-import { SITE } from "@/lib";
+import { CONTENT, SITE } from "@/lib";
 
 const Hero: Component = () => {
 	return (
@@ -11,8 +11,8 @@ const Hero: Component = () => {
 			<p class="mt-4 text-xl text-text-muted">{SITE.tagline}</p>
 			<p class="mt-2 text-text-subtle max-w-lg">{SITE.description}</p>
 			<div class="mt-8 flex flex-wrap gap-4">
-				<Button variant="primary">View work</Button>
-				<Button variant="secondary">Contact</Button>
+				<Button variant="primary">{CONTENT.hero.primaryCta}</Button>
+				<Button variant="secondary">{CONTENT.hero.secondaryCta}</Button>
 			</div>
 		</div>
 	);

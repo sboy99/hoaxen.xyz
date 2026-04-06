@@ -1,32 +1,11 @@
 import type { Component } from "solid-js";
-import { cn } from "@/lib";
-
-type Article = {
-	year: string;
-	title: string;
-	href: string;
-};
-
-const articles: Article[] = [
-	{
-		year: "2024",
-		title: "5 Common Accessibility Pitfalls and How to Avoid Them",
-		href: "#",
-	},
-	{ year: "2020", title: "Integrating Search with a Headless CMS", href: "#" },
-	{
-		year: "2019",
-		title: "Building a Headless Mobile App CMS From Scratch",
-		href: "#",
-	},
-];
+import { CONTENT, cn } from "@/lib";
 
 const Writing: Component = () => {
 	return (
 		<div class="space-y-6">
-			{articles.map((a, i) => (
+			{CONTENT.writing.articles.map((a) => (
 				<a
-					key={i}
 					href={a.href}
 					class={cn(
 						"group flex items-baseline gap-4 text-text-muted hover:text-accent transition-colors",
